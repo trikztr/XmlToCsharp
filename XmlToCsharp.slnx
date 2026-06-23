@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/XmlToCsharp/XmlToCsharp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/XmlToCsharp.Tests/XmlToCsharp.Tests.csproj" />
+  </Folder>
+</Solution>
